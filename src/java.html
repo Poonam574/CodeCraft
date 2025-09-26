@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Java Core Topics Cheat Sheet + Practice</title>
+    <style>
+        body {
+          font-family: Consolas, monospace;
+          background-color: #f4f4f4;
+          margin: 0;
+          padding: 20px;
+        }
+
+        h1, h2 {
+          text-align: center;
+        }
+
+        .container {
+          display: flex;
+          flex-wrap: wrap;
+          gap: 20px;
+        }
+
+        .cheatsheet, .practice {
+          flex: 1;
+          min-width: 300px;
+        }
+
+        pre {
+          background-color: #fff;
+          padding: 20px;
+          border: 1px solid #ccc;
+          overflow-x: auto;
+          white-space: pre-wrap;
+          height: 80vh;
+          overflow-y: scroll;
+        }
+
+        textarea {
+          width: 100%;
+          height: 80vh;
+          font-family: monospace;
+          font-size: 14px;
+          padding: 10px;
+          border: 1px solid #ccc;
+          resize: vertical;
+          background-color: #fff;
+        }
+
+        .top-link {
+          text-align: center;
+          margin-bottom: 20px;
+        }
+
+        .top-link button {
+          padding: 8px 16px;
+          background-color: #007BFF;
+          border: none;
+          color: white;
+          border-radius: 4px;
+          cursor: pointer;
+        }
+
+        .top-link button:hover {
+          background-color: #0056b3;
+        }
+    </style>
+</head>
+<body>
+
+<div class="top-link">
+    <span>Collection</span>
+    <a href="Collection.html" target="_blank">
+        <button>Learn More</button>
+    </a>
+</div>
+
+<h1>Java Core Topics + Practice</h1>
+
+<div class="container">
+    <!-- Left Side: Cheat Sheet -->
+    <div class="cheatsheet">
+      <pre>
+static                         no need to create object
+non static                     requires object
+
+STACK, HEAP, GC                STACK stores references, HEAP creates objects, GC removes unreferenced
+
+types of variable              local, static, instance (non-static), reference
+
+data types                     primitive: int, float, char | non-primitive: String, arrays
+
+methods                        void or return methods (int, String, etc.)
+
+return / return value          return; vs return value;
+
+constructor                    no return type, same name as class
+
+constructor overloading        same name, different args
+
+this, this()                   refers to current object; constructor chaining
+
+super                          refers to parent class (can call parent constructor)
+
+inheritance                    child inherits parent
+
+multilevel inheritance         A -> B -> C
+
+multiple inheritance           Not in classes, but allowed with interfaces
+
+compiler                       .java --> compiler --> .class
+
+JVM / JRE                      .class --> JVM --> output
+
+String pool vs heap            String x = "abc"; (pool) | String x = new String("abc"); (heap)
+
+.intern()                      moves heap string to pool
+
+isEmpty()                      true if length is 0 (counts space)
+isBlank()                      true if only whitespace (ignores space)
+
+.compareTo()                   compares strings lexicographically
+
+.length(), .charAt(), .indexOf()  → string methods
+
+Wrapper classes                int → Integer, etc.
+String → Integer               Integer.parseInt("123")
+
+Immutable class                final class, private final vars, getters only
+      </pre>
+    </div>
+
+    <!-- Right Side: Java Practice Area -->
+    <div class="practice">
+        <h2>📝 Java Practice Area</h2>
+        <textarea placeholder="Write your Java code here..."></textarea>
+    </div>
+</div>
+
+</body>
+</html>

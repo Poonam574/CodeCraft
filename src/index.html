@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>My GitHub Clone Profile</title>
+    <link rel="stylesheet" href="style.css"/>
+    <link
+            rel="stylesheet"
+            href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+</head>
+<body>
+<div id="login-page" class="center">
+    <h2>Login to GitHub Clone</h2>
+    <input type="text" id="username" placeholder="Enter username"/>
+    <button onclick="login()">Login</button>
+    <div class="welcome-image">
+        <img src="assets/study.jpg" alt="Welcome Study" />
+    </div>
+</div>
+
+<div id="profile-page" class="hidden">
+    <header>
+        <img src="assets/profile.png" alt="Profile" class="profile-pic"/>
+        <div>
+            <h1 id="display-name">Your Name</h1>
+            <p>@<span id="display-username"></span></p>
+        </div>
+        <div class="social-toggle-container">
+            <button id="social-toggle-btn">Social Links</button>
+
+            <div id="social-links" class="social-links hidden">
+                <a href="https://github.com/Poonam574" target="_blank" aria-label="GitHub">
+                    <i class="fab fa-github"></i>
+                </a>
+                <a href="https://linkedin.com/in/yourusername" target="_blank" aria-label="LinkedIn">
+                    <i class="fab fa-linkedin"></i>
+                </a>
+                <a href="https://yourportfolio.com" target="_blank" aria-label="Portfolio">
+                    <i class="fas fa-user"></i>
+                </a>
+            </div>
+        </div>
+
+
+
+        <div class="contact-wrapper">
+            <button id="contact-toggle-btn">Contact Me</button>
+
+            <div id="contact-info" class="contact-info hidden">
+                <div class="contact-card">
+                    <i class="fas fa-phone fa-2x"></i>
+                    <span>+91 8088138668</span>
+                </div>
+                <div class="contact-card">
+                    <i class="fas fa-envelope fa-2x"></i>
+                    <span>poonamkalal476@gmail.com</span>
+                </div>
+            </div>
+        </div>
+
+
+    </header>
+
+    <section class="courses">
+        <h2>My Courses</h2>
+        <div class="course-list">
+            <div class="course">
+                <img src="assets/java.png" alt="Java"/>
+                <span>Java</span>
+                <a href="java.html" target="_blank">
+                    <button>Learn More</button>
+                </a>
+            </div>
+
+            <div class="course">
+                <img src="assets/springboot.jpg" alt="Spring Boot"/>
+                <span>Spring Boot</span>
+                <a href="spring_boot.html" target="_blank">
+                    <button>Learn More</button>
+                </a>
+            </div>
+
+            <div class="course">
+                <img src="assets/mysql.png" alt="MySQL"/>
+                <span>MySQL</span>
+                <a href="https://dev.mysql.com/doc/" target="_blank">
+                    <button>Learn More</button>
+                </a>
+            </div>
+
+            <div class="course">
+                <img src="assets/tools.png" alt="Tools"/>
+                <span>Tools</span>
+                <a href="https://dev.tools.com/doc/" target="_blank">
+                    <button>Learn More</button>
+                </a>
+            </div>
+
+            <div class="course">
+                <img src="assets/server.png" alt="Server"/>
+                <span>Server</span>
+                <a href="Basics.html" target="_blank">
+                    <button>Learn More</button>
+                </a>
+            </div>
+        </div>
+    </section>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

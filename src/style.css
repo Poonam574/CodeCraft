@@ -1,0 +1,209 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color:#3f8cee;
+  margin: 0;
+  padding: 0;
+}
+h1{
+color: white;
+}
+p{
+color: white;
+}
+
+.center {
+  text-align: center;
+  margin-top: 100px;
+}
+
+input {
+  padding: 10px;
+  font-size: 16px;
+}
+
+button {
+  padding: 10px 15px;
+  font-size: 16px;
+  background-color:#020202;
+  color: white;
+  border: none;
+  margin-left: 10px;
+  cursor: pointer;
+}
+
+.hidden {
+  display: none;
+}
+
+header {
+  background-color: #c130c100;
+  padding: 20px;
+  display: flex;
+  align-items: center;
+  box-shadow:0 2px 6px #000000
+}
+
+.profile-pic {
+  width: 180px;
+  border-radius: 50%;
+  margin-right: 20px;
+
+}
+
+.courses {
+  padding: 20px;
+  background-color:#c9ba39;
+  margin: 20px;
+  border-radius: 8px;
+}
+
+.course-list {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  margin-top: 10px;
+}
+
+.course {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.course img {
+  width: 120px;
+  height: 120px;
+  margin-bottom: 10px;
+   border: dashed;
+}
+.welcome-image {
+    text-align: center;
+    margin: 20px 0;
+}
+
+.welcome-image img {
+    max-width: 300px;
+    width: 80%;
+    border-radius: 10px;
+    box-shadow:-1px 0px 19px 9px #141515;
+}
+/* Container pinned to top-right */
+.social-toggle-container {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    z-index: 1000;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+}
+
+/* Button styling */
+#social-toggle-btn {
+    background-color: #0073b1;
+    color: white;
+    border: none;
+    padding: 8px 14px;
+    font-size: 14px;
+    border-radius: 6px;
+    cursor: pointer;
+    box-shadow: 3px 3px 8px rgba(0, 0, 0, 0.1);
+    transition: all 0.2s ease;
+}
+
+#social-toggle-btn:hover {
+    background-color: #005b90;
+}
+
+/* Social icons container */
+.social-links {
+    margin-top: 10px;
+    display: flex;
+    gap: 10px;
+    background: #fff;
+    padding: 8px 12px;
+    border-radius: 8px;
+    box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Hidden by default */
+.hidden {
+    display: none;
+}
+
+/* Icon styling */
+.social-links a i {
+    font-size: 18px;
+    color: #333;
+    transition: color 0.3s, transform 0.2s;
+}
+
+.social-links a:hover i {
+    color: #0073b1;
+    transform: scale(1.2);
+}
+
+
+
+.contact-wrapper {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  z-index: 1000; /* Bring to front */
+}
+
+/* Optionally add this for testing visibility */
+.contact-wrapper {
+  background: rgba(255, 0, 0, 0.1);
+}
+
+
+/* Contact Me button */
+#contact-toggle-btn {
+    background-color: #d2be00;
+    color:#020202;
+    padding: 8px 16px;
+    border: none;
+    border-radius: 6px;
+    font-size: 14px;
+    cursor: pointer;
+    box-shadow: 3px 3px 8px rgba(0, 0, 0, 0.1);
+    transition: all 0.2s ease;
+}
+
+#contact-toggle-btn:hover {
+    background-color: #388e3c;
+}
+
+/* Contact info cards */
+.contact-info {
+    margin-top: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    background: #fff;
+    padding: 10px 14px;
+    border-radius: 8px;
+    box-shadow: 4px 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.contact-card {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 14px;
+    color: #333;
+}
+
+.contact-card i {
+    color: #555;
+}
+
+.contact-card span {
+    color: #444;
+}
+
+/* Hidden by default */
+.hidden {
+    display: none;
+}
